@@ -1,0 +1,379 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+    <meta name="view-port" content="width=device-width,initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="ie=edge">
+	<link rel="stylesheet"  href="css/bootstrap.min.css">
+	
+    
+  <title> GICW</title>
+  <!----------------------icons link bootstrap---------------------->
+  <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />
+     
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <script src="https://kit.fontawesome.com/a076d05399.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+
+<style>
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background: rgb(2, 17, 59);
+}
+
+ul li {
+  display: block;
+  position: relative;
+  float: left;
+  background: rgb(2, 17, 59);
+}
+
+/* This hides the dropdowns */
+
+
+li ul { display: none; }
+
+ul li a {
+  display: block;
+  padding: 1em;
+  text-decoration: none;
+  white-space: nowrap;
+  color: #fff;
+}
+
+ul li a:hover { background: #2c3e50; }
+
+/* Display the dropdown */
+
+
+li:hover > ul {
+  display: block;
+  position: absolute;
+}
+
+li:hover li { float: none; }
+
+li:hover a { background: rgb(2, 17, 59); }
+
+li:hover li a:hover { background: #2c3e50; }
+
+.main-navigation li ul li { border-top: 0; }
+
+/* Displays second level dropdowns to the right of the first level dropdown */
+
+
+ul ul ul {
+  left: 100%;
+  top: 0;
+}
+
+/* Simple clearfix */
+
+
+
+ul:before,
+ul:after {
+  content: " "; /* 1 */
+  display: table; /* 2 */
+}
+
+ul:after { clear: both; }
+    
+ .hero-image {
+  background-image: url("clg.jpg");
+  height: 120px;
+    
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  
+}
+.section-heading {
+      float: right;
+  font-size: 30px;
+  font-weight: 300;
+  line-height: 2;
+  margin-top: 30px;
+  margin-left: 120px;
+  color: white;
+  font-family: 'open sans', arial, sans-serif;
+}
+    
+
+ .FixFooter {
+  background-color: rgb(2, 2, 29);
+  color: white;
+  padding-top: 50px;
+  font-size: 12px;
+  
+}
+
+.a-white {
+  color: white;
+  text-decoration: none;
+}
+.a-white:hover {
+  text-decoration: none;
+}
+.border-bottom {
+  display: inline-block;
+  padding: 0 0 10px 0;
+  margin: 0 0 30px 0;
+  border-bottom: 2px solid white;
+}
+.white-text {
+  color: white;
+}
+
+    
+</style>
+</head>
+
+<body>
+  <!-------------------------------slider--------------------------------->
+
+<div class=" container-fluid hero-image">
+  <div class="row">
+   <div class="logoside col-md-4 col-sm-4">
+      <a class="logo" href="https://gcuf.edu.pk/"><img src="logo.jepg" alt="Logo"></a>
+  </div>
+  <div class="info col-md-8 col-sm-8">
+    
+  <h3 class="section-heading">Government Islamia College for Women Faisalabad</h3>
+  </div>
+  </div>
+    </div>  
+   
+    <!---------navbar------------->
+<ul class="main-navigation">
+  <li><a href="#">Home</a></li>
+  <li><a href="#">Faculties</a>
+    <ul>
+      <li><a href="#">Faculty of Sciences</a>
+        <ul>
+            <li> <a href="dept_botny.php">Botany</a></li>
+            <li> <a href="dept_zoology.php">Zoology</a></li>
+            <li><a href="dept-computer-science.php">Computer Science</a></li>
+            <li><a href="dept_mathematics.php">Mathematics</a></li>
+            <li><a href="dept_physics.php">Physics</a></li>
+            <li><a href="dept_statistic.php">Statistics</a></li>
+            <li><a href="dept_chemistry.php">Chemistry</a></li>
+            <li><a href="dept_biology.php">Biology</a></li>
+        </ul>
+        </li>
+      <li><a href="#">Faculty of Art & Social Sciences</a>
+        <ul>
+           
+            <li> <a href="dept_islamic_study.php">Islamic Studies</a></li>
+            <li> <a href="dept_urdu.php">Urdu</a></li>
+            <li><a href="dept_economics.php">Economics</a></li>
+            <li><a href="dept_homeeconomics.php">Home Economics</a></li>
+            <li><a href="dept_history.php">History</a></li>
+            <li><a href="dept_pakistanstudy.php">Pakistan Study</a></li>
+            <li><a href="dept_geography.php">Geography</a></li>
+        </ul>
+      </li>
+      <li><a href="#">Faculty of linguistic </a>
+        <ul>
+             <li> <a href="dept_english.php">English </a></li>
+            <li> <a href="dept_punjabi.php">Punjabi</a></li>
+            <li> <a href="dept_arabic.php">Arabic</a></li>
+            <li><a href="dept_persion.php">Persion</a></li>
+            <li><a href="dept_sociology.php">Sociology</a></li>
+            <li><a href="dept_education.php">Education</a></li>
+            <li><a href="dept_pholosophy.php">Pholosophy</a></li>
+            <li><a href="dept_physicaleducation.php">Physical Education</a></li>
+            <li><a href="dept_psychology.php">Psychology</a></li>
+            
+        </ul>
+        </li>
+    </ul>
+  </li>
+  
+</ul>
+<br><br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br>
+    <br><br><br><br><br><br><br>
+  
+  <!---------------------------------- Footer---------------------------------->
+<footer class="page-footer font-small unique-color-dark" id="footer">
+  <!-- Footer main -->
+  <div class="container-fluid text-center text-md-left mt-5 FixFooter">
+    <div class="row mt-3">
+      <div class="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
+        <h4 class="text-uppercase font-weight-bold border-bottom">
+          Information About
+        </h4>
+
+        <p>
+          <span class="glyphicon glyphicon-education"></span>
+          <a href="#" class="a-white"> About GICW</a> <br />
+
+          <span class="glyphicon glyphicon-education"></span>
+          <a href="#" class="a-white"> Faculties & Examinations</a><br />
+
+          <span class="glyphicon glyphicon-education"></span>
+          <a href="#" class="a-white"> About Courses </a><br />
+
+          <span class="glyphicon glyphicon-education"></span>
+          <a href="#" class="a-white"> Admission</a>
+        </p>
+      </div>
+
+      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h4 class="text-uppercase font-weight-bold border-bottom">
+          Resources
+        </h4>
+
+        <p>
+          <i class="fa fa-download"></i>
+          <a href="#!" class="a-white">Downloads</a>
+        </p>
+        <p>
+          <i class="fas">&#xf594;</i>
+          <a href="#!" class="a-white">Library</a>
+        </p>
+        <p>
+          <i class="fab fa-leanpub"></i>
+          <a href="#!" class="a-white">Prospectus</a>
+        </p>
+        <p>
+          <i class="far fa-id-card"></i>
+          <a href="#!" class="a-white">Newsletters</a>
+        </p>
+        <p>
+          <span class="glyphicon glyphicon-education"></span>
+          <a href="#!" class="a-white">Student Portal login</a>
+        </p>
+      </div>
+      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mb-4">
+        <h4 class="text-uppercase font-weight-bold border-bottom">
+          GICW Brochures
+        </h4>
+
+        <p>
+          <a href="#!" class="a-white">BA</a>
+        </p>
+        <p>
+          <a href="#!" class="a-white">BSc</a>
+        </p>
+        <p>
+          <a href="#!" class="a-white">BS(Hons)</a>
+        </p>
+        <p>
+          <a href="#!" class="a-white">M.A</a>
+        </p>
+      </div>
+      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-4">
+        <h4 class="text-uppercase font-weight-bold border-bottom">
+          Contact us
+        </h4>
+
+        <p>
+          <i class="fas fa-home mr-3"></i> Eid Gah Rd, Block B Model Town,
+          FSD
+        </p>
+        <p><i class="fas fa-envelope mr-3"></i> <a href="#!" class="a-white">info@example.com</a></p>
+        <p><i class="fas fa-phone mr-3"></i> + 01 234 567 88</p>
+        <p><i class="fas fa-print mr-3"></i> + 01 234 567 89</p>
+      </div>
+    </div>
+  </div>
+  <div style="background-color: rgb(2, 17, 59);">
+    <div class="container">
+      <div class="row py-4 d-flex align-items-center">
+        <div
+          class="col-md-6 col-lg-5 white-text text-center text-md-left mb-4 mb-md-0"
+        >
+          <h6 class="mb-0">Copyright @ 2020 | Govt. Islamia College Women Faisalabad</h6>
+        </div>
+        <div class="col-md-6 col-lg-7 text-center text-md-right">
+          <!-- Facebook -->
+          <a class="fb-ic">
+            <i
+              class="fa fa-facebook-f white-text mr-4"
+              style="font-size: 24px;"
+            ></i>
+          </a>
+          <!-- Twitter -->
+          <a class="tw-ic">
+            <i
+              style="font-size: 24px;"
+              class="fa fa-twitter white-text mr-4"
+            ></i>
+          </a>
+          <!-- Google +-->
+          <a class="gplus-ic">
+            <i
+              class="fa fa-google-plus white-text mr-4"
+              style="font-size: 24px;"
+            ></i>
+          </a>
+          <!--Linkedin -->
+          <a class="li-ic">
+            <i
+              class="fa fa-linkedin white-text mr-4"
+              style="font-size: 24px;"
+            ></i>
+          </a>
+          <!--Instagram-->
+          <a class="ins-ic">
+            <i
+              class="fa fa-instagram white-text"
+              style="font-size: 24px;"
+            ></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+ 
+</footer>
+
+  
+   
+    
+    
+    
+<div class="css-script-ads">
+    <script src="js/jquery.js"></script>
+<script src="js/bootstrap.min.js"></script> 
+    <script type="text/javascript"><!--
+google_ad_client = "ca-pub-2783044520727903";
+/* CSSScript Demo Page */
+google_ad_slot = "3025259193";
+google_ad_width = 728;
+google_ad_height = 90;
+//-->
+</script> 
+      <script type="text/javascript"
+src="//pagead2.googlesyndication.com/pagead/show_ads.js">
+</script></div>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-46156385-1', 'cssscript.com');
+  ga('send', 'pageview');
+
+</script>
+</body>
+</html>

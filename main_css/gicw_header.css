@@ -1,0 +1,23 @@
+/* .gicw_header {
+  background-image: url("home_images/header-blur.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+} */
+nav.navbar {
+  background-color: #ff7f00 !important;
+}
+
+.about-heading {
+  font-size: 20px;
+  letter-spacing: 0.1em;
+  margin-bottom: 30px;
+  padding-bottom: 5px;
+  text-transform: uppercase;
+  display: inline-block;
+  font-weight: bold;
+  font-family: sans-serif;
+  border-bottom-style: solid;
+  border-bottom-color: rgb(2, 17, 59);
+  border-width: thick;
+  margin-top: 0;
+}

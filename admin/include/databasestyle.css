@@ -1,0 +1,112 @@
+/* ===================== */
+/* COMMOM CSS */
+body{
+    background: #f1f1f1;
+    font-family: sans-serif,arial,Helvetica;
+}
+
+a,
+a:hover,
+a:focus{
+    text-decoration: none;
+    outline: none;
+}
+
+ul{
+    margin:0;
+    padding:0;
+    list-style:none;
+}
+
+
+
+/* ===================== */
+/*======table======*/
+.wrapper
+{
+    height: 100%;
+    padding-left: 15%;
+    width: 80%;
+}
+
+
+/* ===================== */
+
+#wrapper-admin{
+    padding: 100px 0 0;
+}
+
+
+
+#header-admin{
+    width: 100%;
+    background-color:rgb(2, 17, 59);
+    padding: 15px 0;
+    color: #fff;
+    display: inline-block;
+   
+    
+}
+
+#header-admin .admin-logout{
+    margin-top: 0px;
+   padding-right: 40px;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 600;
+    text-transform: uppercase;
+    float: right;
+    
+}
+
+#header-admin .admin-logout:hover{
+    text-decoration: underline;
+}
+
+#admin-menubar{
+    background-color: #fff;
+}
+#admin-menubar .admin-menu{
+    font-size: 0;
+}
+#admin-menubar .admin-menu li{
+    display: inline-block;
+    margin: 0 5px 0 0;
+}
+#admin-menubar .admin-menu li a{
+    color:rgb(2, 17, 59) ;
+    font-size: 16px;
+    font-weight: 600;
+    text-transform: uppercase;
+    padding: 7px 15px;
+    display: block;
+    transition: all 0.3s;
+}
+
+#admin-menubar .admin-menu li a:hover{
+    color: #fff;
+    background-color: rgb(2, 17, 59);
+}
+
+
+
+
+/* Footer Styling */
+#footer{
+    color: #fff;
+    padding:15px 0;
+    text-align:center;
+    background-color:rgb(2, 17, 59);
+}
+
+#footer  a{
+    color:#fff;
+}
+
+#footer  span  a:hover{
+    text-decoration: underline;
+}
+
+/* ===================== */
+/* FrontEnd CSS END */
+/* ===================== */

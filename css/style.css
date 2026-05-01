@@ -1,0 +1,385 @@
+/* ===================== */
+/* COMMON CSS */
+/* ===================== */
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f1f1f1;
+  font-family: sans-serif, arial, Helvetica;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+a,
+a:hover,
+a:focus {
+  text-decoration: none;
+  outline: none;
+}
+
+.btn:focus,
+button:focus {
+  outline: none;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+h2.page-heading {
+  margin: 5px 0 30px;
+  padding: 0 5px 10px;
+  border-bottom: 2px solid #333;
+}
+
+/* ===================== */
+/* ADMIN PANEL */
+/* ===================== */
+
+#wrapper-admin {
+  padding: 100px 0 0;
+}
+
+img.logo {
+  width: 100%;
+}
+
+/* ===================== */
+/* HEADER - DARK NAVY */
+/* ===================== */
+
+#header-admin {
+  background: #0d1b2a;
+  padding: 15px 0;
+}
+
+#header-admin .admin-logout {
+  color: #fff;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* ===================== */
+/* ADMIN MENU BAR - DARK NAVY, HORIZONTAL */
+/* ===================== */
+
+#admin-menubar {
+  background: #0d1b2a;
+  width: 100%;
+  overflow-x: auto;
+  min-height: 44px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#admin-menubar::-webkit-scrollbar {
+  height: 3px;
+}
+#admin-menubar::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+#admin-menubar .container-fluid {
+  padding: 0;
+}
+
+#admin-menubar ul.admin-menu {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#admin-menubar ul.admin-menu li.nav-item {
+  flex-shrink: 0;
+}
+
+#admin-menubar ul.admin-menu li.nav-item a,
+#admin-menubar ul.admin-menu li.nav-item a.nav-link {
+  color: #cccccc;
+  display: block;
+  padding: 12px 15px;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid transparent;
+  transition: background 0.2s, color 0.2s, border-color 0.2s;
+}
+
+#admin-menubar ul.admin-menu li.nav-item a:hover,
+#admin-menubar ul.admin-menu li.nav-item a.nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+#admin-menubar ul.admin-menu li.nav-item a.active,
+#admin-menubar ul.admin-menu li.nav-item a.nav-link.active {
+  color: #4ade80;
+  border-bottom: 2px solid #4ade80;
+}
+
+/* ===================== */
+/* ADMIN CONTENT */
+/* ===================== */
+
+#admin-content {
+  padding: 30px 0;
+  flex: 1;
+}
+
+#admin-content .admin-heading {
+  font-size: 32px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+/* ADD NEW BUTTON */
+#admin-content .add-new {
+  background: #0d1b2a;
+  color: #fff;
+  padding: 10px 18px;
+  display: inline-block;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  margin-top: 10px;
+}
+
+#admin-content .add-new:hover {
+  background: #1a3550;
+  color: #fff;
+}
+
+/* ===================== */
+/* ADMIN TABLE */
+/* ===================== */
+
+table.content-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+}
+
+table.content-table thead {
+  background: #1a1a2e;
+  color: #fff;
+}
+
+table.content-table thead th {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border: none;
+}
+
+table.content-table thead th:nth-child(2) {
+  text-align: left;
+}
+
+table.content-table tbody tr {
+  border-bottom: 1px solid #e0e0e0;
+}
+
+table.content-table tbody tr:nth-child(even) {
+  background: #f5f5f5;
+}
+
+table.content-table tbody tr:nth-child(odd) {
+  background: #fff;
+}
+
+table.content-table tbody tr:hover {
+  background: #eef2ff;
+}
+
+table.content-table tbody td {
+  padding: 12px 16px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  vertical-align: middle;
+}
+
+table.content-table tbody td:nth-child(2) {
+  text-align: left;
+}
+
+/* Edit / Delete icons */
+table.content-table td.edit a,
+table.content-table td.delete a {
+  font-size: 16px;
+  color: #0d1b2a;
+}
+
+table.content-table td.edit a:hover {
+  color: #1a3550;
+}
+
+table.content-table td.delete a:hover {
+  color: #c0392b;
+}
+
+/* ID column */
+table.content-table td.id {
+  font-weight: 600;
+  color: #555;
+}
+
+/* ===================== */
+/* ADMIN PAGINATION */
+/* ===================== */
+
+.admin-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.admin-pagination li a {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #0d1b2a;
+  color: #fff;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.admin-pagination li a:hover {
+  background: #1a3550;
+}
+
+.admin-pagination li.active a {
+  background: #1a3550;
+  border-bottom: 2px solid #4ade80;
+}
+
+/* ===================== */
+/* FOOTER - DARK NAVY, STICKY */
+/* ===================== */
+
+#footer {
+  background: #0d1b2a;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: auto;
+}
+
+#footer p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* ===================== */
+/* FRONTEND HEADER */
+/* ===================== */
+
+#header {
+  background: #0d1b2a;
+  text-align: center;
+  padding: 15px;
+}
+
+#logo {
+  width: 65%;
+}
+
+/* ===================== */
+/* FRONTEND NAVBAR */
+/* ===================== */
+
+#menu-bar {
+  background: #0d1b2a;
+  text-align: center;
+}
+
+.menu > li > a {
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.menu > li > a:hover {
+  border-top: 2px solid #fff;
+}
+
+/* ===================== */
+/* CONTENT */
+/* ===================== */
+
+#main-content .post-container {
+  background: #fff;
+  padding: 25px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#main-content .post-content h3 a {
+  color: #0d1b2a;
+}
+
+#main-content .post-content h3 a:hover {
+  color: #1a3550;
+}
+
+#main-content .post-content .post-img:hover {
+  border: 3px solid #1a3550;
+}
+
+#main-content .post-content a.read-more {
+  background: #0d1b2a;
+  color: #fff;
+}
+
+/* ===================== */
+/* SIDEBAR */
+/* ===================== */
+
+#sidebar h4 {
+  border-left: 3px solid #0d1b2a;
+}
+
+#sidebar .search-post .btn {
+  background: #0d1b2a;
+  border: none;
+  color: #fff;
+}
+
+/* ===================== */
+/* FRONTEND PAGINATION */
+/* ===================== */
+
+.pagination li a {
+  background: #0d1b2a;
+  color: #fff;
+}
+
+/* ===================== */
+/* EXTRA */
+/* ===================== */
+
+.dim-blue {
+  background: #0d1b2a;
+  color: white;
+  text-align: center;
+}

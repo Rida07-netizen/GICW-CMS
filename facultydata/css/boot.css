@@ -1,0 +1,32 @@
+.cbox{
+	border:5px solid;
+}
+.arow{
+	border:5px solid yellow;
+	padding-top:10px;
+}
+.adiv{
+	height:60px;
+	background-color:red;
+}
+.bdiv{
+	height:60px;
+	background-color:gray;
+	
+}
+.cdiv{
+	height:60px;
+	background-color:chocolate;
+}
+.ddiv{
+	height:60px;
+	background-color:green;
+}
+.ediv{
+	height:60px;
+	background-color:skyblue;
+}
+.fdiv{
+	height:60px;
+	background-color:orange;
+}

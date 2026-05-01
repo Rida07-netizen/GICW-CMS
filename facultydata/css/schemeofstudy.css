@@ -1,0 +1,26 @@
+.accordion {
+  font-weight: bold;
+  color: rgb(2, 17, 59);
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  font-size: 15px;
+  transition: 0.4s;
+  border: none;
+  margin-bottom: 5px;
+  border-bottom-color: rgb(238, 238, 238);
+  background-color:  #F4F4F4;
+}
+
+.active, .accordion:hover {
+  background-color: #F4F4F4;
+}
+    .fa-stack{font-size: 18px;float: right;}
+.panel {
+  padding: 0 18px;
+  background-color: white;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.2s ease-out;
+}
